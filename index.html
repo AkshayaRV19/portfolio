@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+   <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-lg shadow-sm z-50">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-5 md:px-8 py-3 md:py-4">
+
+        <!-- Logo -->
+        <a href="index.html">
+            <img src="images/AK LOGO.png" class="w-10 h-10 md:w-12 md:h-12">
+        </a>
+
+        <!-- Desktop Menu -->
+        <ul class="hidden lg:flex gap-8 font-medium">
+
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+
+        </ul>
+
+        <!-- Right Buttons -->
+        <div class="hidden lg:flex items-center gap-3">
+
+            <a href="akshaya resume.pdf"
+               download
+               class="bg-black text-white px-5 py-3 rounded-xl">
+
+                Resume
+
+            </a>
+
+            <button id="theme-toggle"
+            class="bg-gray-200 p-3 rounded-xl">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Mobile Right Controls -->
+        <div class="flex items-center gap-3 lg:hidden">
+
+            <button id="theme-toggle-mobile"
+            class="bg-gray-200 p-2.5 rounded-xl text-lg">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn"
+            class="text-2xl">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Mobile Menu -->
+
+    <div id="mobile-menu"
+    class="hidden lg:hidden bg-white shadow-md">
+
+        <a href="#about" class="block px-6 py-3 border-b border-gray-100">About</a>
+
+        <a href="#skills" class="block px-6 py-3 border-b border-gray-100">Skills</a>
+
+        <a href="#experience" class="block px-6 py-3 border-b border-gray-100">Experience</a>
+
+        <a href="#projects" class="block px-6 py-3 border-b border-gray-100">Projects</a>
+
+        <a href="#certifications" class="block px-6 py-3 border-b border-gray-100">Certifications</a>
+
+        <a href="#contact" class="block px-6 py-3 border-b border-gray-100">Contact</a>
+
+        <a href="akshaya resume.pdf" download class="block px-6 py-4 font-medium text-blue-600">
+            <i class="fa-solid fa-download mr-2"></i>Download Resume
+        </a>
+
+    </div>
+
+</nav>
+
+
+
+   <section class="min-h-screen flex items-center pt-28 pb-16 lg:pt-24 lg:pb-0">
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid md:grid-cols-2 gap-12 md:gap-16 lg:gap-20 items-center">
+
+        <!-- LEFT -->
+        <div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+                Hi, I'm
+                <span class="text-gray-800">Akshaya!!</span>
+            </h1>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold mt-3">Software Developer</h2>
+
+            <p class="mt-8 text-gray-600 leading-8">
+                I'm a passionate Software Developer and a third-year B.Tech Information Technology
+                student with a strong interest in creating innovative and user-friendly applications.
+                I enjoy working with technologies like HTML, CSS, JavaScript, Python, SQL, and
+                modern web development frameworks. Through academic projects
+                and internships, I have gained hands-on experience in building practical
+                software solutions.
+            </p>
+
+            <div class="mt-8 flex gap-4">
+                <div class="flex items-center gap-2 text-gray-700">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Chennai, India
+                </div>
+            </div>
+
+            <div class="mt-4 flex items-center gap-2 text-green-600">
+                <div class="w-3 h-3 rounded-full bg-green-500 animate-pulse"></div>
+                Available for new projects
+            </div>
+
+            <div class="flex gap-6 mt-10 text-2xl">
+                <a href="https://github.com/AkshayaRV19"><i class="fab fa-github hover:text-black"></i></a>
+                <a href="https://www.linkedin.com/in/akshaya-raghuram-952533345/"><i class="fab fa-linkedin hover:text-blue-600"></i></a>
+            </div>
+        </div>
+        <div class="terminal-card w-full h-full">
+  <div class="terminal-dots">
+    <span class="dot red"></span>
+    <span class="dot yellow"></span>
+    <span class="dot green"></span>
+  </div>
+  <pre id="terminal-text"></pre>
+</div>
+    
+
+    </div>
+
+</section>
+    <!-- ABOUT -->
+
+    <section id="about" class="py-28 bg-white">
+
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+            <!-- Heading -->
+            <div class="text-center mb-16">
+
+                <span class="bg-gray-100 px-4 py-1 rounded-full text-sm text-gray-600">
+                    About Me
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl font-bold mt-6">
+                    Curious about me? Here you have it.
+                </h2>
+
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+                <!-- Image -->
+                 
+
+                <div class="flex justify-center">
+
+                    <div class="relative w-full max-w-[20rem] sm:max-w-[24rem] lg:max-w-[27rem]">
+
+                        <div class="absolute w-full h-full bg-gray-200 rounded-xl top-6 left-6 right-6"></div>
+
+                        <img src="images/abtme.png"
+                            class="relative w-full h-[30rem] sm:h-[26rem] lg:h-[35rem] object-cover rounded-xl mt-2 shadow-3xl">
+
+                    </div>
+
+                </div>
+                
+
+                <!-- Content -->
+
+                <div>
+
+                    <h3 class="text-3xl font-bold mb-6">
+                        Passionate Software Developer!
+                    </h3>
+
+                    <p class="text-gray-600 leading-8 mb-5">
+
+                        I'm a Information technology student passionate about building
+                        responsive, user-friendly web applications. I enjoy creating
+                        clean interfaces, writing efficient code, and continuously
+                        learning modern technologies.
+
+                    </p>
+
+                    <p class="text-gray-600 leading-8 mb-5">
+
+                        I have experience in HTML, CSS, Tailwind CSS, Bootstrap,
+                        JavaScript, React, Python, SQL, and Flask. My goal is
+                        to develop impactful applications while improving my
+                        problem-solving and development skills.
+
+                    </p>
+
+                    <p class="text-gray-600 leading-8">
+
+                        Apart from coding, I enjoy learning new technologies,
+                        contributing to projects, and exploring new design ideas.
+
+                    </p>
+
+                    <!-- Details -->
+
+                    <div class="grid md:grid-cols-2 gap-5 mt-10">
+
+                        <ul class="space-y-3 text-gray-700">
+
+                            <li>✔ B.Tech Information Technology</li>
+
+                            <li>✔ Developer</li>
+
+                            <li>✔ Full Stack Learner</li>
+
+                            <li>✔ logical thinker</li>
+
+                        </ul>
+
+                        <ul class="space-y-3 text-gray-700">
+
+                            <li>✔ Problem Solver</li>
+
+                            <li>✔ Quick Learner</li>
+
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ===================== SKILLS ===================== -->
+
+    <section id="skills" class="py-24 bg-gray-50">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Heading -->
+
+            <div class="text-center mb-16">
+
+                <span class="bg-gray-200 text-gray-700 px-4 py-1 rounded-full text-sm">
+                    Skills
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl font-bold mt-5">
+                    The skills, tools and technologies I'm really good at
+                </h2>
+
+            </div>
+
+            <!-- Skills Grid -->
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 sm:gap-8 lg:gap-10">
+
+                <!-- HTML -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=html"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">HTML5</p>
+                </div>
+
+                <!-- CSS -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=css"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">CSS3</p>
+                </div>
+
+                <!-- JavaScript -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=js"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">JavaScript</p>
+                </div>
+
+                <!-- Tailwind -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=tailwind"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">Tailwind CSS</p>
+                </div>
+
+                <!-- Bootstrap -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=bootstrap"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">Bootstrap</p>
+                </div>
+
+                <!-- Python -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=python"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">Python</p>
+                </div>
+
+
+                <!-- MySQL -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=mysql"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">MySQL</p>
+                </div>
+
+                <!-- Git -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=git"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">Git</p>
+                </div>
+
+                <!-- GitHub -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=github"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">GitHub</p>
+                </div>
+
+                <!-- VS Code -->
+
+                <div class="group flex flex-col items-center">
+                    <img src="https://skillicons.dev/icons?i=vscode"
+                        class="w-16 h-16 rounded-xl transition duration-300 group-hover:scale-110">
+                    <p class="mt-3 font-medium text-gray-700">VS Code</p>
+                </div>
+
+                <!-- ChatGPT -->
+
+                <div class="group flex flex-col items-center">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-black flex items-center justify-center transition duration-300 group-hover:scale-110">
+                        <img src="images/chatgpt.png" class="w-12 h-12">
+                    </div>
+                    <p class="mt-3 font-medium text-gray-700">ChatGPT</p>
+                </div>
+
+                <!-- Gemini -->
+
+                <div class="group flex flex-col items-center">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-black flex items-center justify-center transition duration-300 group-hover:scale-110">
+                        <img src="https://cdn.simpleicons.org/googlegemini/white" class="w-8 h-8">
+                    </div>
+                    <p class="mt-3 font-medium text-gray-700">Gemini</p>
+                </div>
+
+                <!-- Claude -->
+
+                <div class="group flex flex-col items-center">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-black flex items-center justify-center transition duration-300 group-hover:scale-110">
+                        <img src="https://cdn.simpleicons.org/claude" class="w-8 h-8">
+                    </div>
+                    <p class="mt-3 font-medium text-gray-700">Claude</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= EXPERIENCE ================= -->
+
+    <section id="experience" class="py-24 bg-white">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <!-- Heading -->
+
+            <div class="text-center mb-16">
+
+                <span class="bg-gray-100 px-4 py-1 rounded-full text-gray-600 text-sm">
+                    Experience
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl font-bold mt-5">
+                    Here's a summary of my journey
+                </h2>
+
+            </div>
+
+            <!-- Card 1 -->
+
+            <div class="bg-white rounded-2xl shadow-lg p-8 mb-10">
+
+                <div class="grid lg:grid-cols-3 gap-6 lg:gap-10">
+
+                    <div>
+                        <h2 class="text-3xl font-bold text-green-600">
+                            TuskMelon
+                        </h2>
+
+                        <p class="text-gray-500 mt-2">
+                            Business Solutions
+                        </p>
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-2xl font-semibold">
+                            Developer Intern
+                        </h3>
+
+                        <ul class="mt-5 space-y-3 text-gray-600 list-disc ml-5">
+
+                            <li>Developed responsive web pages using HTML, CSS and JavaScript.</li>
+                            <li>Worked with Bootstrap and Tailwind CSS.</li>
+                            <li>Integrated frontend with backend modules.</li>
+                            <li>integrated with ai tools and technologies</li>
+                            <li>Fixed UI bugs and improved responsiveness.</li>
+
+                        </ul>
+
+                    </div>
+
+                    <div class="lg:text-right">
+
+                        <p class="text-gray-500">
+                            June 2026 – July 2026
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="bg-white rounded-2xl shadow-lg p-8 mb-10">
+
+                <div class="grid lg:grid-cols-3 gap-6 lg:gap-10">
+
+                    <div>
+
+                        <h2 class="text-3xl font-bold text-blue-600">
+                            Oasis Infobyte
+                        </h2>
+
+                        <p class="text-gray-500 mt-2">
+                            Virtual Internship
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-2xl font-semibold">
+                            Python Developer Intern
+                        </h3>
+
+                        <ul class="mt-5 space-y-3 text-gray-600 list-disc ml-5">
+
+                            <li>Built Python automation projects.</li>
+
+                            <li>Worked with file handling and data processing.</li>
+
+                            <li>Created GUI and backend applications.</li>
+
+                            <li>Completed assigned internship tasks.</li>
+
+                        </ul>
+
+                    </div>
+
+                    <div class="lg:text-right">
+
+                        <p class="text-gray-500">
+                            july 2025-august-2025
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+
+                <div class="grid lg:grid-cols-3 gap-6 lg:gap-10">
+
+                    <div>
+
+                        <h2 class="text-3xl font-bold text-red-600">
+                            Maincrafts
+                        </h2>
+
+                        <p class="text-gray-500 mt-2">
+                            Virtual Internship
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-2xl font-semibold">
+                            Datascience and Data analyst intern
+                        </h3>
+
+                        <ul class="mt-5 space-y-3 text-gray-600 list-disc ml-5">
+
+                            <li>Analyzed and cleaned real-world datasets.</li>
+                            <li>Performed Exploratory Data Analysis (EDA).</li>
+                            <li>Created visualizations using Matplotlib.</li>
+                            <li>Worked with Python, SQL, Pandas, and NumPy.</li>
+                            <li>Generated insights and analytical reports.</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="lg:text-right">
+
+                        <p class="text-gray-500">
+                            june 2026-july-2026
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+    </section>
+    <!-- ===================== PROJECTS ===================== -->
+
+    <section id="projects" class="py-24 bg-gray-50">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Heading -->
+
+            <div class="text-center mb-16">
+
+                <span class="bg-gray-200 px-4 py-1 rounded-full text-gray-700 text-sm">
+                    Projects
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl font-bold mt-5">
+                    Some of the noteworthy projects I have built
+                </h2>
+
+            </div>
+
+            <!-- Project 1 -->
+
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden mb-16">
+
+                <div class="grid lg:grid-cols-2">
+
+                    <!-- Image -->
+
+                    <div class="bg-gray-100 flex justify-center items-center p-6 sm:p-10">
+
+                        <img src="images/sm1.jpeg" alt="Popup View" class="w-full h-auto max-w-sm rounded-xl shadow-lg hover:scale-105 duration-300">
+
+                    </div>
+
+                    <!-- Content -->
+
+                    <div class="p-6 sm:p-10">
+
+                        <h3 class="text-3xl font-bold mb-5">
+                            Smart-Attend
+                        </h3>
+
+                        <p class="text-gray-600 leading-8">
+
+                            Face Recognition based attendance system developed
+                            using Python, OpenCV and SQLite database. It
+                            automatically recognizes students and records
+                            attendance securely.
+
+                        </p>
+
+                        <div class="flex flex-wrap gap-3 mt-8">
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Python</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">OpenCV</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">SQLite</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Flask</span>
+
+                        </div>
+
+                        <div class="mt-8 flex gap-5">
+
+                            <a href="https://github.com/AkshayaRV19/smart_attendance-"
+                                class="bg-black text-white px-6 py-3 rounded-xl hover:bg-gray-800">
+                                GitHub
+                            </a>
+
+                            <a href="https://1drv.ms/p/c/33a1dab8b3c7f01c/IQAjTAYQoOCcRJHvQTPMIQmoAQ7J_janE5qSy9LL-e5mces?e=mPeuz7"
+                                class="border border-black px-6 py-3 rounded-xl hover:bg-black hover:text-white">
+                                check it out
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 2 -->
+
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden mb-16">
+
+                <div class="grid lg:grid-cols-2">
+
+                    <!-- Content -->
+
+                    <div class="p-6 sm:p-10 order-2 lg:order-1">
+
+                        <h3 class="text-3xl font-bold mb-5">
+                            CineVerse Movie Ticket Booking
+                        </h3>
+
+                        <p class="text-gray-600 leading-8">
+
+                            A movie ticket booking web application with seat
+                            selection, booking confirmation, admin dashboard
+                            and SQLite database integration.
+
+                        </p>
+
+                        <div class="flex flex-wrap gap-3 mt-8">
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">HTML</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">CSS</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Flask</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">SQLite</span>
+
+                        </div>
+
+                        <div class="mt-8 flex gap-5">
+
+                            <a href="https://github.com/AkshayaRV19/Moving-ticket-booking-sytem"
+                                class="bg-black text-white px-6 py-3 rounded-xl hover:bg-gray-800">
+                                GitHub
+                            </a>
+
+                            <a href="https://1drv.ms/p/c/33a1dab8b3c7f01c/IQATDPCwXOTyTLPpNHUx_8FxAZvAOFGDVXiNzWIVEA6xrH0?e=BefbQP"
+                                class="border border-black px-6 py-3 rounded-xl hover:bg-black hover:text-white">
+                                Checkit out
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Image -->
+
+                    <div class="bg-gray-100 flex justify-center items-center p-6 sm:p-10 order-1 lg:order-2">
+
+                        <img src="images/cv1.jpeg" class="w-full h-auto max-w-sm rounded-xl shadow-lg hover:scale-105 duration-300">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 3 -->
+
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden mb-16">
+
+                <div class="grid lg:grid-cols-2">
+
+                    <div class="bg-gray-100 flex justify-center items-center p-6 sm:p-10">
+
+                        <img src="images/spendtok.jpeg" class="w-full h-auto max-w-sm rounded-xl shadow-lg hover:scale-105 duration-300">
+
+                    </div>
+
+                    <div class="p-6 sm:p-10">
+
+                        <h3 class="text-3xl font-bold mb-5">
+                            SpendTok - Voice Expense Tracker
+                        </h3>
+
+                        <p class="text-gray-600 leading-8">
+
+                            A voice-controlled expense tracker built using
+                            Python, Speech Recognition and SQLite.
+                            Users can record expenses through voice commands
+                            and visualize spending patterns.
+
+                        </p>
+
+                        <div class="flex flex-wrap gap-3 mt-8">
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Python</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Speech Recognition</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Flask</span>
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">SQLite</span>
+
+                        </div>
+
+                        <div class="mt-8 flex gap-5">
+
+                            <a href="https://github.com/AkshayaRV19/SPENDTOK"
+                                class="bg-black text-white px-6 py-3 rounded-xl hover:bg-gray-800">
+                                GitHub
+                            </a>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 4 -->
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+
+                <div class="grid lg:grid-cols-2">
+
+                    <!-- Project Image -->
+                    <div class="bg-gray-100 flex justify-center items-center p-6 sm:p-10 order-1 lg:order-2">
+
+                        <img src="images/job scheduler.jpeg" class="w-full h-auto max-w-sm rounded-xl shadow-lg hover:scale-105 duration-300">
+
+                    </div>
+
+                    <!-- Project Details -->
+                    <div class="p-6 sm:p-10">
+
+                        <h3 class="text-3xl font-bold mb-5">
+                            Job Scheduler System
+                        </h3>
+
+                        <p class="text-gray-600 leading-8">
+
+                            A web-based Job Scheduler application that helps users create,
+                            organize, prioritize, and track tasks efficiently. It provides
+                            an intuitive dashboard to manage scheduled jobs, monitor their
+                            progress, and improve productivity.
+
+                        </p>
+
+                        <div class="flex flex-wrap gap-3 mt-8">
+
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">HTML</span>
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">CSS</span>
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Tailwind CSS</span>
+                            <span class="bg-gray-200 px-4 py-2 rounded-full">Python</span>
+
+                        </div>
+
+                        <div class="mt-8 flex gap-5">
+
+                            <a href="https://github.com/AkshayaRV19/Job-Scheduling-System-"
+                                class="bg-black text-white px-6 py-3 rounded-xl hover:bg-gray-800 duration-300">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ===================== CERTIFICATIONS ===================== -->
+
+    <section id="certifications" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-16">
+            <span class="bg-gray-200 text-gray-700 px-4 py-1 rounded-full text-sm">
+                Certifications
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-bold mt-5">
+                Certifications & Achievements
+            </h2>
+            <p class="text-gray-500 mt-4">
+                Professional certifications and learning accomplishments.
+            </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Card 1 -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden">
+                <div class="relative h-52 w-full overflow-hidden">
+                    <img src="images/maincrafts.jpeg" alt="Data Science Internship Certificate"
+                        class="absolute inset-0 w-full h-full object-cover object-center cursor-pointer hover:scale-105 transition-transform duration-300"
+                        data-popup-target>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Data Science Internship</h3>
+                    <p class="text-gray-600 mb-4">
+                        Completed Data Science Internship with hands-on experience in Python, Pandas, NumPy, and Machine Learning.
+                    </p>
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">completed</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden">
+                <div class="relative h-52 w-full overflow-hidden">
+                    <img src="images/oasisinfobyte.jpg" alt="Python Programming Certificate"
+                        class="absolute inset-0 w-full h-full object-cover object-center cursor-pointer hover:scale-105 transition-transform duration-300"
+                        data-popup-target>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Python Programming</h3>
+                    <p class="text-gray-600 mb-4">
+                        Successfully completed Python Programming certification covering core programming concepts.
+                    </p>
+                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">Certified</span>
+                </div>
+            </div>
+
+            <!-- Card 3 (NPTEL SWAYAM) -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden">
+                <div class="grid grid-cols-2 gap-2 sm:gap-3 p-3">
+                    <img src="images/programming in java.jpeg" alt="Programming in Java Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                    <img src="images/intro to dbms.jpeg" alt="Introduction to DBMS Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">NPTEL SWAYAM</h3>
+                    <p class="text-gray-600 mb-4">
+                        Successfully completed Programming in java and Introduction to DBMS certifications
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm">elite and silver</span>
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">completed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 (Forage) -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden">
+                <div class="grid grid-cols-2 gap-2 sm:gap-3 p-3">
+                    <img src="images/aws.jpeg" alt="AWS Cloud Computing Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                    <img src="images/accenture.jpeg" alt="Accenture Virtual Internship Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Forage</h3>
+                    <p class="text-gray-600 mb-4">
+                        Successfully completed AWS Cloud computing and accenture virtual internship certifications
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">completed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 (DSA) -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden">
+                <img src="images/dsa.jpeg" alt="DSA Certificate" 
+                    class="w-full h-52 object-cover cursor-pointer hover:scale-105 transition-transform duration-300" data-popup-target>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">DSA</h3>
+                    <p class="text-gray-600 mb-4">
+                        Completed Data structures and algorithm course offered by Great learning
+                    </p>
+                    <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm">DSA</span>
+                </div>
+            </div>
+
+            <!-- Card 6 (Microsoft & SQL) -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden">
+                <div class="grid grid-cols-2 gap-2 sm:gap-3 p-3">
+                    <img src="images/m1.jpeg" alt="Microsoft Azure Fundamentals Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                    <img src="images/m2.jpeg" alt="Microsoft AI & ML Fundamentals Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                    
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Microsoft</h3>
+                    <p class="text-gray-600 mb-4">
+                         Successfully completed Microsoft certifications in Azure fundamentals, AI&ML fundamentals, and structured SQL courses.
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">completed</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden">
+                <div class="grid grid-cols-2 gap-2 sm:gap-3 p-3">
+                    <img src="images/PYTHON.jpeg" alt="Python Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                    <img src="images/SQL.jpeg" alt="SQL Certificate"
+                        class="w-full h-52 object-cover rounded-xl hover:scale-105 duration-300 cursor-pointer" data-popup-target>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Hackerrank</h3>
+                    <p class="text-gray-600 mb-4">
+                        Successfully completed hackerrank certifications in python and  structured SQL courses.
+                       
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">completed</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+</div>
+    <!-- ===================== CONTACT ===================== -->
+
+    <section id="contact" class="py-24 bg-gray-50">
+
+        <div class="max-w-4xl mx-auto px-6 text-center">
+
+            <!-- Heading -->
+
+            <span class="bg-gray-200 text-gray-700 px-4 py-1 rounded-full text-sm">
+                Get In Touch
+            </span>
+
+            <h2 class="text-3xl sm:text-4xl font-bold mt-5">
+                Let's Build Something Amazing Together
+            </h2>
+
+            <p class="text-gray-600 mt-5 max-w-2xl mx-auto leading-8">
+                I'm currently looking for internships,Part-time
+                and full-time roles.
+            </p>
+
+            <!-- Email -->
+
+            <div class="mt-12">
+
+                <div class="flex justify-center items-center gap-4 text-2xl font-semibold">
+
+                    <i class="fa-solid fa-envelope text-blue-600"></i>
+
+                    <a href="mailto:yourmail@gmail.com" class="hover:text-blue-600">
+                        akshayarv67@gmail.com
+                    </a>
+
+                </div>
+
+                <div class="flex justify-center items-center gap-4 text-2xl font-semibold mt-6">
+
+                    <i class="fa-solid fa-phone text-green-600"></i>
+
+                    <a href="tel:+919876543210" class="hover:text-green-600">
+                        +91 9087913679
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Social Icons -->
+
+            <div class="flex justify-center gap-8 mt-12 text-3xl">
+
+                <a href="https://github.com/AkshayaRV19" class="hover:text-black duration-300">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/akshaya-raghuram-952533345/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B59I8vJHbRrukj2OJasQPbA%3D%3D"
+                    class="hover:text-blue-600 duration-300">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+
+
+                <a href="https://www.instagram.com/__akshayaaa__19/" class="hover:text-pink-600 duration-300">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ===================== FOOTER ===================== -->
+
+    <footer class="bg-black text-white py-8">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <p class="text-gray-400">
+                © 2026 Akshaya R V. All Rights Reserved.
+            </p>
+
+            <p class="mt-2 text-gray-500 text-sm">
+                Designed & Developed using HTML & Tailwind CSS.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+    <!-- Certificate Popup Modal Container -->
+<div id="certificateModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md">
+    
+    <!-- Modal Box Wrapper -->
+    <div class="relative max-w-4xl w-full bg-slate-900 border border-slate-800 rounded-2xl p-2 shadow-2xl flex flex-col items-center">
+        
+        <!-- Top Close Trigger Button -->
+        <button id="closeModalBtn" class="absolute -top-12 right-0 md:top-4 md:right-4 bg-slate-800 text-slate-300 hover:text-white p-2 rounded-xl border border-slate-700 transition-colors z-10">
+            <svg xmlns="http://w3.org" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <!-- Dynamic Target Image -->
+        <img id="modalImage" src="" alt="Enlarged Certificate View" class="max-h-[80vh] w-auto object-contain rounded-xl shadow-inner">
+        
+    </div>
+</div>
+
+</body>
+
+</html>

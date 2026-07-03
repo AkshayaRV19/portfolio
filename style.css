@@ -1,0 +1,362 @@
+
+        :root {
+            --bg: #fafafa;
+            --surface: #ffffff;
+            --text: #111827;
+            --muted: #4b5563;
+            --card: #ffffff;
+            --nav-bg: rgba(255, 255, 255, 0.8);
+            --nav-text: #1f2937;
+            --shadow: 0 10px 15px rgba(15, 23, 42, 0.08);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        nav {
+            background: var(--nav-bg);
+        }
+
+        footer {
+            background: var(--surface) !important;
+            color: var(--text) !important;
+        }
+
+        footer p,
+        footer a,
+        footer span,
+        footer div {
+            color: inherit !important;
+        }
+
+        .bg-white,
+        .bg-gray-50,
+        .bg-gray-100,
+        .bg-gray-200,
+        .bg-white\/80 {
+            background-color: var(--surface) !important;
+        }
+
+        .text-gray-700,
+        .text-gray-600,
+        .text-gray-500,
+        .text-gray-400,
+        .text-gray-800,
+        .text-gray-900 {
+            color: var(--text) !important;
+        }
+
+        .border-gray-200 {
+            border-color: rgba(148, 163, 184, 0.3) !important;
+        }
+
+        .shadow-lg,
+        .shadow-xl,
+        .shadow-2xl,
+        .shadow-sm {
+            box-shadow: var(--shadow) !important;
+        }
+
+        body.dark {
+            --bg: #0f172a;
+            --surface: #111827;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --card: #1f2937;
+            --nav-bg: rgba(15, 23, 42, 0.92);
+            --nav-text: #e2e8f0;
+            --shadow: 0 10px 15px rgba(0, 0, 0, 0.35);
+        }
+
+        body.dark nav {
+            background: var(--nav-bg);
+        }
+
+        body.dark section,
+        body.dark footer,
+        body.dark .bg-white,
+        body.dark .bg-gray-50,
+        body.dark .bg-gray-100,
+        body.dark .bg-gray-200,
+        body.dark .bg-gray-300,
+        body.dark .bg-gray-400,
+        body.dark .bg-slate-50,
+        body.dark .bg-slate-100,
+        body.dark .bg-slate-200,
+        body.dark .bg-transparent,
+        body.dark [class*="bg-"] {
+            background-color: var(--surface) !important;
+            background-image: none !important;
+        }
+
+        body.dark .bg-white\/80 {
+            background-color: var(--surface) !important;
+        }
+
+        body.dark .text-gray-700,
+        body.dark .text-gray-600,
+        body.dark .text-gray-500,
+        body.dark .text-gray-400,
+        body.dark .text-gray-800,
+        body.dark .text-gray-900,
+        body.dark .text-black,
+        body.dark h1,
+        body.dark h2,
+        body.dark h3,
+        body.dark h4,
+        body.dark h5,
+        body.dark h6,
+        body.dark p,
+        body.dark li,
+        body.dark a,
+        body.dark span,
+        body.dark strong,
+        body.dark small,
+        body.dark div {
+            color: var(--text) !important;
+        }
+
+        body.dark .bg-blue-100 {
+            background-color: #1e40af !important;
+            color: #dbeafe !important;
+        }
+
+        body.dark .bg-green-100 {
+            background-color: #165e3b !important;
+            color: #d1fae5 !important;
+        }
+
+        body.dark .bg-purple-100 {
+            background-color: #5b21b6 !important;
+            color: #ede9fe !important;
+        }
+
+        body.dark .bg-orange-100 {
+            background-color: #c2410c !important;
+            color: #ffedd5 !important;
+        }
+
+        body.dark .bg-red-100 {
+            background-color: #b91c1c !important;
+            color: #fee2e2 !important;
+        }
+
+        body.dark .bg-indigo-100 {
+            background-color: #4338ca !important;
+            color: #e0e7ff !important;
+        }
+
+        body.dark .bg-black {
+            background-color: #111827 !important;
+        }
+
+        body.dark .bg-white,
+        body.dark .bg-gray-50,
+        body.dark .bg-gray-100,
+        body.dark .bg-gray-200,
+        body.dark .bg-gray-300,
+        body.dark .bg-gray-400,
+        body.dark .bg-white\/80,
+        body.dark .bg-slate-50,
+        body.dark .bg-slate-100,
+        body.dark .bg-slate-200,
+        body.dark section,
+        body.dark footer,
+        body.dark .rounded-2xl,
+        body.dark .rounded-3xl,
+        body.dark .rounded-xl,
+        body.dark .shadow-lg,
+        body.dark .shadow-xl,
+        body.dark .shadow-2xl,
+        body.dark .shadow-sm {
+            background-color: #111827 !important;
+            background-image: none !important;
+        }
+
+        body.dark .text-gray-700,
+        body.dark .text-gray-600,
+        body.dark .text-gray-500,
+        body.dark .text-gray-400,
+        body.dark .text-gray-800,
+        body.dark .text-gray-900,
+        body.dark .text-black,
+        body.dark h1,
+        body.dark h2,
+        body.dark h3,
+        body.dark h4,
+        body.dark h5,
+        body.dark h6,
+        body.dark p,
+        body.dark li,
+        body.dark a,
+        body.dark span,
+        body.dark strong,
+        body.dark small,
+        body.dark div {
+            color: #f8fafc !important;
+        }
+
+        body.dark .hover\:bg-black:hover {
+            background-color: #000 !important;
+        }
+
+        body.dark a:hover {
+            color: #93c5fd !important;
+        }
+
+        .code-editor {
+            background-color: #0f172a !important;
+            color: #f8fafc !important;
+        }
+
+        .code-editor-title {
+            background-color: #111827 !important;
+            color: #cbd5e1 !important;
+            border-color: rgba(148, 163, 184, 0.2) !important;
+        }
+
+        .code-editor-body {
+            background-color: transparent !important;
+            color: #e2e8f0 !important;
+        }
+
+        .code-editor-body span,
+        .code-editor-body small,
+        .code-editor-body strong,
+        .code-editor-body p,
+        .code-editor-body li {
+            color: inherit !important;
+        }
+          .terminal-card {
+    background: #0d0d12;
+    border-radius: 12px;
+    padding: 20px 24px;
+    max-width: 420px;
+    font-family: 'Courier New', monospace;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+  }
+ 
+  .terminal-dots {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+ 
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+ 
+  .dot.red { background: #ef5350; }
+  .dot.yellow { background: #ffca28; }
+  .dot.green { background: #66bb6a; }
+ 
+  #terminal-text {
+    color: #c9b8ff;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 110px;
+    white-space: pre-wrap;
+  }
+
+@media (max-width: 480px) {
+  .terminal-card {
+    padding: 16px 18px;
+  }
+  #terminal-text {
+    font-size: 12.5px;
+    min-height: 90px;
+  }
+}
+
+.nav-link{
+    color:#4B5563;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-link:hover{
+    color:#2563EB;
+}
+
+.nav-link.active{
+    color:#2563EB;
+    font-weight:700;
+}
+
+.nav-link.active::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:3px;
+    background:#2563EB;
+    border-radius:20px;
+}
+.modal {
+  display: none; 
+  position: fixed; 
+  z-index: 1000; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  background-color: rgba(0,0,0,0.9); 
+}
+
+/* Modal Image Positioning */
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 80%;
+  max-height: 80%;
+}
+
+/* Close Button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  cursor: pointer;
+}
+.modal1{
+  display: none; 
+  position: fixed; 
+  z-index: 1000; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  background-color: rgba(0,0,0,0.9); 
+}
+
+/* Modal Image Positioning */
+.modalcontent1 {
+  margin: auto;
+  display: block;
+  max-width: 80%;
+  max-height: 80%;
+}
+
+
